@@ -1,0 +1,14 @@
+# n8n
+.n8n
+node_modules/
+*.log
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
